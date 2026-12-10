@@ -1,6 +1,6 @@
 # Nhật ký giữ – sửa – loại bỏ (Phần C, Mức AI: AI-2)
 
-Họ tên: ...............................  Mã sinh viên: ...............
+Họ tên: Nguyễn Minh Hiếu  Mã sinh viên: B25DTCN169
 
 Quyết định: **giữ** (đúng ở mọi trường hợp biên, giữ nguyên), **sửa** (giữ cách làm của AI, thêm hoặc thay vài dòng), **loại bỏ** (bỏ cách làm của AI, viết lại). Bằng chứng: tên test `test_em_` em viết, kết quả của test đó với bản của AI (xanh hay đỏ, dòng thông báo của pytest) và với bản em đã sửa.
 
